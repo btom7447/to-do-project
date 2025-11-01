@@ -1,0 +1,166 @@
+/* === Base Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter",
+    system-ui, sans-serif;
+}
+
+body {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* === Form === */
+.new-item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  min-width: 500px;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border: 1px solid #d2d2d7;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: black;
+  background-color: #fafafa;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #97c9ff;
+  background-color: #fff;
+}
+
+/* === Buttons === */
+.btn {
+  padding: 12px 10px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: background-color 0.25s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background-color: #1d1d1f;
+  transform: translateY(-1px);
+}
+
+.btn-danger {
+  background-color: #e63946;
+  margin-left: 0.5rem;
+}
+
+.btn-danger:hover {
+  background-color: #d62828;
+}
+
+/* === Todo List === */
+.header {
+  margin-top: 2.5rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  color: #000;
+}
+
+.list {
+  list-style: none;
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.list li:hover {
+  background-color: #f9f9f9;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.list label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #007aff;
+}
+
+.list li.completed label {
+  text-decoration: line-through;
+  color: #a1a1a6;
+}
+
+/* === Empty State === */
+.empty {
+  text-align: center;
+  color: #a1a1a6;
+  font-size: 0.95rem;
+  padding: 1.5rem;
+}
+
+/* === Small Animations === */
+.list li {
+  animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
